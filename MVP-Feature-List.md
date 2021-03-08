@@ -1,30 +1,30 @@
-## Interactive Elements
-
-Users can animate react elements while journeying through interactive environments. Upon animation, informational modals will pop up, revealing css properties used to create the animation.
-
-#### Color Picker
-
-Users can use color picker to customize interactive elements.
-
-#### Instructional Modals
-
-Upon clicking on an animated element, a modal will pop up giving users insight and tips into how the element is animated with CSS.
+# **ProAnimate Features**
+Users can interact with animate react elements while journeying through custom illustrative environments.
 
 
-## Navigation Application Map
+- ## Instructional Modals
 
-Pop up zoo map will allow users view list of environments and smoothly navigate to different pages in the application.
-
-## Animation Glossary
-
-Users will be able to reference an ordered and searchable list of all animations rendered in the application.
+    Upon animation, informational modals will pop up, revealing css properties used to create the animation.
 
 
-## AI Elements
+- ## Navigation Application Map
 
-Users will be able to communicate with interactive elements using conversational Artificial Intelligence.
+    Pop up zoo map will allow users view list of environments and smoothly navigate to different pages in the application.
+
+- ## Animation Glossary
+
+    Users will be able to reference an ordered and searchable list of all animations rendered in the application.
 
 
-## Light/Dark Mode Toggle
+- ## AI Elements
 
-Users may customize their experience by toggling between a Day and Night time setting.
+    Users will be able to communicate with interactive elements using conversational Artificial Intelligence.
+
+- ## Color Picker
+
+    Users can use color picker to customize interactive elements.
+
+
+- ## Light/Dark Mode Toggle
+
+    Users may customize their experience by toggling between a Day and Night time setting.
