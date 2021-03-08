@@ -9,7 +9,7 @@ Users can interact with and animate react elements while journeying through cust
 
 - ## Navigation Application Map
 
-    Pop up zoo map will allow users to view list of environments and smoothly navigate to different pages in the application.
+    Pop up site map will allow users to view list of environments and smoothly navigate to different pages in the application.
 
 - ## Animation Glossary
 
