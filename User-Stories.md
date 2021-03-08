@@ -21,12 +21,19 @@ How will a user navigate through the application?
 
 - A user will navigate to different pages in the application through the interactive Site Map, which has a quick link located in the bottom right corner of every page.
 
-### Color Picker
+---
 
-As a user, I want to change the color of an animal element
-
+As a user, I want to change the customize an element.
 
 What will the user do to change the color of an animal?
 
-- A use will click a color picker window and select the color they want applied to the element.
+- A user will be able to click a color picker window and select the color they want applied to the element.
+
+--- 
+
+As a user, I want to browse all of the animations rendered in the application in one place.
+
+Where can a user go to see an indexed list of animations?
+
+- Users can navigate to the Animation Glossary to view and search all animations.
 
