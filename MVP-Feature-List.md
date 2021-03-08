@@ -1,5 +1,5 @@
 # **ProAnimate Features**
-Users can interact with animate react elements while journeying through custom illustrative environments.
+Users can interact with and animate react elements while journeying through custom illustrative environments.
 
 
 - ## Instructional Modals
